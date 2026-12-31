@@ -2,6 +2,10 @@
 
 **Forkful** is a recipe and food discovery website built using HTML and CSS. It brings together recipes from different cuisines and presents ingredients and cooking instructions in a simple, browsable website.
 
+## Live Demo
+
+**Visit the website:** [https://forkful-three.vercel.app/](https://forkful-three.vercel.app/)
+
 ## Project Overview
 
 The website provides a home page with food categories and separate recipe pages for different cuisines. Visitors can explore dishes, read about food traditions, and follow the listed ingredients and preparation steps. A dedicated page also contains additional recipes such as sandwiches, salads, doughnuts, and French fries.
